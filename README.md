@@ -12,19 +12,9 @@ Always Remember! Running data folders in TiddlyServer (or TiddlyWiki on Node) ru
 
 ## End of life
 
-I think the time has come to officially sunset support for TiddlyServer. It does what it does and it does do it well, but there are some things it could do better. I've been working on [MultiWikiServer](https://github.com/TiddlyWiki/MultiWikiServer/), a new, officially sanctioned server solution for TiddlyWiki that uses databases. 
+I think the time has come to officially sunset support for TiddlyServer. It does what it does and it does do it well, but there are some things it could do better. I've been working on [MultiWikiServer](https://github.com/TiddlyWiki/MultiWikiServer/), an official server solution for TiddlyWiki that uses databases. 
 
 **New in 0.2.7**, MWS supports serving static files, and saving single file wikis via the PUT saver, similar to TiddlyServer. It also supports combining the path names between between static and wiki, allowing you to serve static files around your wikis. The only difference is that Node folders are not supported. They will have to be stored in the database, though I'd argue that the experience is better. 
-
-A few things TiddlyServer does that I really don't like. 
-
-- Auth is terrible. Granted it's probably secure enough, but the user experience is awful. MWS is way better.
-- It runs data folders. Literally loads JavaScript and executes it on the server, just like Node TiddlyWiki. MWS stores everything in a database and only runs it client-side. There are better ways to do server-side code if you need that for some reason. 
-- It's not easy to update your TiddlyWiki version. I was planning to automatically publish new slim versions but that never happened. Not sure when I'll resurrect that, but maybe someday. If you want to update your TiddlyWiki version, install the desired version next to your settings.json and then use `_datafolderserver` to set the path to the tiddlywiki folder (relative to settings.json). 
-
-But it solved a use case which will always be relevant. 
-
-- It serves data folders, single-file wikis, and static files together. Transparently. MWS doesn't do that, at least not yet. 
 
 ## Notes for 2.2
 
