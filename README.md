@@ -6,6 +6,10 @@ https://arlen22.github.io/tiddlyserver/
 
 TiddlyServer takes the server command of TiddlyWiki on NodeJS and adds it to a static file server. This means you can load and serve any TiddlyWiki data folder in the same way you can serve a single file TiddlyWiki. 
 
+## Warning 
+
+Always Remember! Running data folders in TiddlyServer (or TiddlyWiki on Node) runs user code on your computer. Never let anyone edit your data folder who you do not fully trust with access to the computer running TiddlyServer. They can literally write code that will run under the TiddlyServer process. This is an intended feature of data folders with TiddlyServer and Node TiddlyWiki.
+
 ## End of life
 
 I think the time has come to officially sunset support for TiddlyServer. It does what it does and it does do it well, but there are some things it could do better. I've been working on [MultiWikiServer](https://github.com/TiddlyWiki/MultiWikiServer/), a new, officially sanctioned server solution for TiddlyWiki that uses databases. 
